@@ -63,4 +63,12 @@ export const certificatesData = [
     thumbnail: '/cert/thumbnails/young_turk_round1_cert.webp',
     file: '/cert/young_turk_round1_cert.pdf',
   },
+  {
+    id: 'ju-hack-2026',
+    title: 'JU TechFest\u201926 Hackathon \u2014 2nd Runner Up',
+    issuer: 'JECRC University',
+    date: 'Oct 2026',
+    thumbnail: '/cert/thumbnails/JU_Hack.webp',
+    file: '/cert/JU_Hack.pdf',
+  },
 ];

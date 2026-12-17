@@ -3,6 +3,7 @@ import { Mail } from 'lucide-react';
 import { GitHubIcon, LinkedInIcon } from '../icons';
 import { newspaper, contactInfo, footerContent } from '../../data/newspaper';
 import VisitorCount from './VisitorCount';
+import NowPlaying from './NowPlaying';
 
 const SectionLink = ({ item }) =>
   item.href.startsWith('/') ? (
@@ -58,6 +59,8 @@ const NewsFooter = () => (
             LinkedIn
           </a>
         </div>
+
+        <NowPlaying />
       </div>
 
       <div className="nw-footer-stamp">

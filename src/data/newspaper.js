@@ -3,7 +3,7 @@
 
 export const SITE = {
   origin: 'https://aryan.runs-on.dev',
-  resume: '/Resume_5th_sem.pdf',
+  resume: '/universal.pdf',
   defaultTitle: 'Aryan Anand | Portfolio — Full-Stack Developer & AI Engineer (JUET)',
 };
 

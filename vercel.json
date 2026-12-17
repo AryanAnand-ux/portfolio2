@@ -35,15 +35,42 @@
     }
   ],
   "rewrites": [
-    { "source": "/", "destination": "/index.html" },
-    { "source": "/certifications", "destination": "/certifications/index.html" },
-    { "source": "/case-files/ai-cad-workbench", "destination": "/case-files/ai-cad-workbench/index.html" },
-    { "source": "/case-files/juet-nexus", "destination": "/case-files/juet-nexus/index.html" },
-    { "source": "/case-files/loom2", "destination": "/case-files/loom2/index.html" },
-    { "source": "/case-files/graphql-vs-rest", "destination": "/case-files/graphql-vs-rest/index.html" },
-    { "source": "/case-files/file-converter", "destination": "/case-files/file-converter/index.html" },
-    { "source": "/case-files/hy-kero-predictor", "destination": "/case-files/hy-kero-predictor/index.html" },
-    { "source": "/case-files/cybersecurity-breach-analytics", "destination": "/case-files/cybersecurity-breach-analytics/index.html" }
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/certifications",
+      "destination": "/certifications/index.html"
+    },
+    {
+      "source": "/case-files/ai-cad-workbench",
+      "destination": "/case-files/ai-cad-workbench/index.html"
+    },
+    {
+      "source": "/case-files/juet-nexus",
+      "destination": "/case-files/juet-nexus/index.html"
+    },
+    {
+      "source": "/case-files/loom2",
+      "destination": "/case-files/loom2/index.html"
+    },
+    {
+      "source": "/case-files/graphql-vs-rest",
+      "destination": "/case-files/graphql-vs-rest/index.html"
+    },
+    {
+      "source": "/case-files/file-converter",
+      "destination": "/case-files/file-converter/index.html"
+    },
+    {
+      "source": "/case-files/hy-kero-predictor",
+      "destination": "/case-files/hy-kero-predictor/index.html"
+    },
+    {
+      "source": "/case-files/cybersecurity-breach-analytics",
+      "destination": "/case-files/cybersecurity-breach-analytics/index.html"
+    }
   ],
   "headers": [
     {
@@ -107,7 +134,7 @@
       ]
     },
     {
-      "source": "/(resume_5th_sem_v5\\.pdf)",
+      "source": "/(universal\\.pdf)",
       "headers": [
         {
           "key": "X-Robots-Tag",
